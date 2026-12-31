@@ -74,10 +74,28 @@ A centralized Splunk dashboard providing an overview of Windows and Linux endpoi
 - PowerShell Activity Monitoring
 - Recent Security Activity
 - Windows Failed Login Monitoring
+- 
+### Home SOC - Infrastructure Monitoring
 
-The dashboard includes interactive drilldowns to investigate underlying events and review relevant log details.
+A centralized Splunk dashboard providing an overview of Windows and Linux endpoint activity.
+
+**Monitoring panels include:**
+- Endpoint Log Activity
+- Event Distribution
+- Windows Security Monitoring
+- Linux Authentication Monitoring
+- PowerShell Activity Monitoring
+- Recent Security Activity
+- Windows Failed Login Monitoring
+
+### Infrastructure Monitoring Dashboard
+
+![Home SOC Infrastructure Dashboard](images/20-home-soc-infrastructure-dashboard.png)
+
+This dashboard provides centralized visibility into Windows and Linux endpoint activity, security events, authentication activity, and PowerShell operations. Interactive drilldowns allow investigation of underlying events.
 
 Dashboard screenshots and investigation evidence will be added as the scenarios are completed.
+
 ## Key Learnings
 - Deploying and configuring a centralized SIEM using Splunk Enterprise.
 - Installing and managing Splunk Universal Forwarders on Windows and Linux.
