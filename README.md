@@ -36,9 +36,9 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 
 ### Kali Linux Endpoint
 - Installed Splunk Universal Forwarder.
-- Configured collection of `/var/log/syslog` and `/var/log/auth.log`.
-- Configured rsyslog for system and authentication logging.
-- Verified log forwarding to Splunk Enterprise.
+- Verified rsyslog service is active.
+- Configured monitoring of `/var/log/syslog` and `/var/log/auth.log`.
+- Verified Linux system and authentication logs are indexed in Splunk.
 ## Security Monitoring Scenarios
 
 ## Dashboards and Evidence
