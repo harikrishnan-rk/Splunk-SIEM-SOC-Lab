@@ -2,6 +2,12 @@
 
 A practical home SOC lab built using Splunk Enterprise to monitor Windows and Linux endpoints, investigate security events, and demonstrate Tier-1 SOC analyst workflows.
 
+## Project Status
+
+**Current Stage:** Initial SIEM deployment and endpoint monitoring completed.
+
+**Next Stage:** Security scenario execution, investigation, and evidence documentation.
+
 ## Project Overview
 
 This project demonstrates the deployment of a centralized SIEM environment using Splunk Enterprise, with Windows and Linux endpoints forwarding logs for security monitoring and investigation.
