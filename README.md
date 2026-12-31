@@ -17,7 +17,12 @@ The lab consists of three virtual machines hosted in VMware Workstation Pro:
 
 Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterprise over TCP port 9997.
 ## Technologies Used
-
+- **SIEM:** Splunk Enterprise 10.6.1.1
+- **Log Collection:** Splunk Universal Forwarder 10.9.0.3
+- **Virtualization:** VMware Workstation Pro
+- **Operating Systems:** Windows 11 and Kali Linux
+- **Log Forwarding:** TCP 9997
+- **Search and Analysis:** Splunk Search Processing Language (SPL)
 ## Lab Setup
 
 ## Security Monitoring Scenarios
