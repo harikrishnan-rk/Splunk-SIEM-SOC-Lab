@@ -49,7 +49,6 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 - Configured monitoring of `/var/log/syslog` and `/var/log/auth.log`.
 - Verified Linux system and authentication logs are indexed in Splunk.
 ## Security Monitoring Scenarios
-## Security Monitoring Scenarios
 
 ### Scenario 01: Endpoint Authentication Monitoring
 **Status:** Completed
@@ -100,7 +99,7 @@ A centralized Splunk dashboard providing an overview of Windows and Linux endpoi
 
 This dashboard provides centralized visibility into Windows and Linux endpoint activity, security events, authentication activity, and PowerShell operations. Interactive drilldowns allow investigation of underlying events.
 
-Dashboard screenshots and investigation evidence will be added as the scenarios are completed.
+Detailed investigation procedures, findings, and supporting evidence are maintained in the individual scenario documentation.
 
 ## Key Learnings
 - Deploying and configuring a centralized SIEM using Splunk Enterprise.
