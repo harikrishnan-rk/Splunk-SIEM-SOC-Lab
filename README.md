@@ -40,7 +40,18 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 - Configured monitoring of `/var/log/syslog` and `/var/log/auth.log`.
 - Verified Linux system and authentication logs are indexed in Splunk.
 ## Security Monitoring Scenarios
+### Scenario 01: Windows Authentication Monitoring
+- Monitor successful and failed Windows logon events.
+- Analyse Windows Security Event IDs 4624 and 4625.
+- Investigate authentication activity using Splunk searches.
+- Distinguish normal authentication activity from suspicious events.
 
+### Scenario 02: Linux Authentication Monitoring
+- Monitor Linux authentication and system logs.
+- Investigate sudo and su activity.
+- Review authentication records for suspicious activity.
+
+*Additional scenarios will be documented as the lab develops.*
 ## Dashboards and Evidence
 
 ## Key Learnings
