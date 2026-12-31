@@ -4,9 +4,9 @@ A practical home SOC lab built using Splunk Enterprise to monitor Windows and Li
 
 ## Project Status
 
-**Current Stage:** Initial SIEM deployment and endpoint monitoring completed.
+**Current Stage:** Initial SIEM deployment, endpoint monitoring, and Scenario 01 — Endpoint Authentication Monitoring completed.
 
-**Next Stage:** Security scenario execution, investigation, and evidence documentation.
+**Next Stage:** Scenario 02 — Suspicious Process and Command Execution.
 
 ## Project Overview
 
@@ -49,18 +49,36 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 - Configured monitoring of `/var/log/syslog` and `/var/log/auth.log`.
 - Verified Linux system and authentication logs are indexed in Splunk.
 ## Security Monitoring Scenarios
-### Scenario 01: Windows Authentication Monitoring
-- Monitor successful and failed Windows logon events.
+## Security Monitoring Scenarios
+
+### Scenario 01: Endpoint Authentication Monitoring
+**Status:** Completed
+
+- Monitor successful and failed authentication activity across Windows and Linux endpoints.
 - Analyse Windows Security Event IDs 4624 and 4625.
-- Investigate authentication activity using Splunk searches.
-- Distinguish normal authentication activity from suspicious events.
+- Investigate Linux SSH authentication failures and PAM authentication records.
+- Detect and investigate repeated failed login attempts.
+- Use Splunk searches to distinguish normal authentication activity from potentially suspicious events.
 
-### Scenario 02: Linux Authentication Monitoring
-- Monitor Linux authentication and system logs.
-- Investigate sudo and su activity.
-- Review authentication records for suspicious activity.
+**Detailed Documentation:** [Scenario 01 — Endpoint Authentication Monitoring](scenarios/scenario-01-endpoint-authentication-monitoring/README.md)
 
-*Additional scenarios will be documented as the lab develops.*
+### Scenario 02: Suspicious Process and Command Execution
+**Status:** Planned
+
+- Monitor potentially suspicious process and command execution activity across Windows and Linux endpoints.
+- Investigate Windows PowerShell Operational logs and suspicious command execution.
+- Review Linux command and authentication activity.
+- Identify and investigate potentially suspicious endpoint activity using Splunk.
+
+### Scenario 03: Network Reconnaissance and Threat Detection
+**Status:** Planned
+
+- Investigate network reconnaissance and port scanning activity.
+- Monitor suspicious connection attempts and network-related events.
+- Analyse activity generated from the Kali Linux testing environment.
+- Correlate network-related activity with endpoint events using Splunk.
+
+
 ## Dashboards and Evidence
 
 ### Home SOC - Infrastructure Monitoring
