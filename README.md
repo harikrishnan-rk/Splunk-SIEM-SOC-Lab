@@ -24,7 +24,21 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 - **Log Forwarding:** TCP 9997
 - **Search and Analysis:** Splunk Search Processing Language (SPL)
 ## Lab Setup
+### Splunk Enterprise Server
+- Installed and configured Splunk Enterprise.
+- Enabled receiving on TCP port 9997.
+- Created the `main` index for centralized log collection.
 
+### Windows Endpoint
+- Installed Splunk Universal Forwarder.
+- Configured collection of Windows Security, System, and Application logs.
+- Enabled PowerShell Operational event collection.
+
+### Kali Linux Endpoint
+- Installed Splunk Universal Forwarder.
+- Configured collection of `/var/log/syslog` and `/var/log/auth.log`.
+- Configured rsyslog for system and authentication logging.
+- Verified log forwarding to Splunk Enterprise.
 ## Security Monitoring Scenarios
 
 ## Dashboards and Evidence
