@@ -70,3 +70,9 @@ The dashboard includes interactive drilldowns to investigate underlying events a
 
 Dashboard screenshots and investigation evidence will be added as the scenarios are completed.
 ## Key Learnings
+- Deploying and configuring a centralized SIEM using Splunk Enterprise.
+- Installing and managing Splunk Universal Forwarders on Windows and Linux.
+- Collecting and analysing Windows Security, PowerShell, and Linux authentication logs.
+- Writing SPL queries to investigate security events.
+- Building monitoring dashboards with interactive drilldowns.
+- Investigating authentication activity and distinguishing normal events from potentially suspicious behaviour.
