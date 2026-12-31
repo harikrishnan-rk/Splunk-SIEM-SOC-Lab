@@ -2,7 +2,7 @@
 
 **Project:** Splunk SIEM SOC Lab  
 **Scenario:** 01  
-**Status:** Investigation completed; GitHub evidence upload pending  
+**Status:** Investigation completed; evidence committed to GitHub  
 **Environment:** Windows 11 Client and Kali Linux  
 **SIEM Platform:** Splunk Enterprise 10.6.1.1
 
@@ -79,7 +79,7 @@ EventCode=4625 earliest=-15m
 index=main host="kali"
 sourcetype="linux_secure"
 "Failed password" earliest=-15m
-| rex field=_raw "Failed password for (invalid user )?(?<Account>\\S+) from (?<Source_IP>\\S+) port (?<Source_Port>\\d+)"
+| rex field=_raw "Failed password for (invalid user )?(?<Account>\S+) from (?<Source_IP>\S+) port (?<Source_Port>\d+)"
 | table _time Account Source_IP Source_Port _raw
 | sort + _time
 ```
@@ -109,11 +109,11 @@ Three controlled failed login attempts were generated and detected by Splunk.
 | Event ID | `4625` |
 | Failed Attempts | 3 |
 | Logon Type | 2 |
-| First Attempt | 13:30:36.482 |
-| Last Attempt | 13:30:41.882 |
+| First Attempt | 13:01:30.482 |
+| Last Attempt | 13:01:41.882 |
 | Failure Reason | Unknown user name or bad password |
 
-The three attempts occurred within approximately **5.4 seconds**.
+The three attempts occurred within approximately **11.4 seconds**.
 
 ### Linux Authentication Findings
 
@@ -174,15 +174,27 @@ These controlled tests demonstrate repeated authentication failure detection. Th
 
 ## Evidence and Screenshots
 
-The following screenshots document the investigation and verified results. Place these files in this scenario's `evidence/` directory.
+The following screenshots provide evidence of the authentication monitoring and investigation activities performed during this scenario.
 
-| Evidence | Description |
-|---|---|
-| [23 – Windows Failed Login](evidence/23-windows-client-failed-login-event.png) | Windows Security Event ID 4625 |
-| [24 – Windows Successful Login](evidence/24-windows-client-successful-login-event.png) | Windows Security Event ID 4624 |
-| [25 – Kali Authentication Monitoring](evidence/25-kali-linux-authentication-monitoring.png) | Kali authentication and sudo activity |
-| [26 – Windows Repeated Failed Logins](evidence/26-windows-client-repeated-failed-logins.png) | Three controlled Windows failed login events |
-| [27 – Kali Repeated Failed SSH Attempts](evidence/27-kali-repeated-failed-ssh-attempts.png) | Three controlled SSH authentication failures |
+### 23 — Windows Failed Login
+
+![Windows Failed Login](evidence/23-windows-client-failed-login-event.png)
+
+### 24 — Windows Successful Login
+
+![Windows Successful Login](evidence/24-windows-client-successful-login-event.png)
+
+### 25 — Kali Authentication Monitoring
+
+![Kali Authentication Monitoring](evidence/25-kali-linux-authentication-monitoring.png)
+
+### 26 — Windows Repeated Failed Logins
+
+![Windows Repeated Failed Logins](evidence/26-windows-client-repeated-failed-logins.png)
+
+### 27 — Kali Repeated Failed SSH Attempts
+
+![Kali Repeated Failed SSH Attempts](evidence/27-kali-repeated-failed-ssh-attempts.png)
 
 ---
 
