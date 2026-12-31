@@ -22,6 +22,9 @@ The lab consists of three virtual machines hosted in VMware Workstation Pro:
 | VM4 | Kali Linux | Linux Monitoring Endpoint | 192.168.1.70 |
 
 Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterprise over TCP port 9997.
+### Network Architecture
+
+![Splunk SOC Lab Architecture](images/splunk-soc-architecture.png)
 ## Technologies Used
 - **SIEM:** Splunk Enterprise 10.6.1.1
 - **Log Collection:** Splunk Universal Forwarder 10.9.0.3
