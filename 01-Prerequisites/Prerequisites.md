@@ -89,7 +89,7 @@ The output showed that TCP port `9997` was listening on the Splunk server. It al
 - Windows-Client: `192.168.1.60`
 - Kali Linux: `192.168.1.70`
 
-![Splunk Receiving Port Verification](../screenshots/02-splunk-receiving-port-9997.png)
+![Splunk Receiving Port Verification](screenshots/02-splunk-receiving-port-9997.png)
 
 ## 6. Windows Monitoring Endpoint Configuration
 
@@ -114,7 +114,7 @@ Select-Object Name, State, StartMode, StartName
 
 The output showed that the `SplunkForwarder` service was running, configured for automatic startup and running under `NT SERVICE\SplunkForwarder`.
 
-![Windows Universal Forwarder Service Configuration](../screenshots/04-windows-forwarder-service-status.png)
+![Windows Universal Forwarder Service Configuration](screenshots/04-windows-forwarder-service-status.png)
 
 ### Forwarder Output Configuration
 
@@ -130,7 +130,7 @@ defaultGroup = default-autolb-group
 server = 192.168.1.50:9997
 ```
 
-![Windows Universal Forwarder Outputs Configuration](../screenshots/07-windows-forwarder-outputs-config.png)
+![Windows Universal Forwarder Outputs Configuration](screenshots/07-windows-forwarder-outputs-config.png)
 
 ### Windows-to-Splunk Connectivity Verification
 
@@ -142,7 +142,7 @@ Test-NetConnection 192.168.1.50 -Port 9997
 
 The output returned `TcpTestSucceeded: True`, confirming TCP connectivity from the Windows endpoint (`192.168.1.60`) to the Splunk server (`192.168.1.50`) on port `9997`.
 
-![Windows to Splunk Connectivity Verification](../screenshots/05-windows-to-splunk-tcp-connectivity.png)
+![Windows to Splunk Connectivity Verification](screenshots/05-windows-to-splunk-tcp-connectivity.png)
 
 ### Forwarding Destination Verification
 
@@ -156,7 +156,7 @@ cd "C:\Program Files\SplunkUniversalForwarder\bin"
 
 The output listed `192.168.1.50:9997` under **Active forwards** and showed no configured but inactive forwarding destinations.
 
-![Windows Universal Forwarder Connection Verification](../screenshots/06-windows-forwarder-connection-verified.png)
+![Windows Universal Forwarder Connection Verification](screenshots/06-windows-forwarder-connection-verified.png)
 
 ### Windows Event Log Collection Configuration
 
@@ -168,7 +168,7 @@ The Windows Universal Forwarder was configured to collect events from three Wind
 
 Each input was configured with `disabled = 0` and assigned to the `main` index.
 
-![Windows Event Log Inputs Configuration](../screenshots/08-windows-eventlog-inputs-config.png)
+![Windows Event Log Inputs Configuration](screenshots/08-windows-eventlog-inputs-config.png)
 
 ### Windows Event Log Ingestion Verification
 
@@ -192,7 +192,7 @@ The results identified the host as `DESKTOP-69UQHJ2`, reflecting the original ho
 
 Although the `System` channel was enabled in the forwarder input configuration, the displayed search results show the three sourcetypes listed above. No System event count is claimed here.
 
-![Windows Event Log Ingestion Verification](../screenshots/09-windows-eventlogs-ingestion-verified.png)
+![Windows Event Log Ingestion Verification](screenshots/09-windows-eventlogs-ingestion-verified.png)
 
 ### Windows Logon Auditing Configuration
 
@@ -209,7 +209,7 @@ This audit setting supports the collection and investigation of Windows authenti
 - **Event ID 4624:** Successful logon.
 - **Event ID 4625:** Failed logon.
 
-![Windows Logon Audit Policy Verification](../screenshots/19-windows-logon-audit-policy-verified.png)
+![Windows Logon Audit Policy Verification](screenshots/19-windows-logon-audit-policy-verified.png)
 
 ## 7. Kali Linux Monitoring Endpoint Configuration
 
@@ -234,7 +234,7 @@ The Kali endpoint showed IP address `192.168.1.70`.
 
 The ping test returned four successful responses with zero packet loss. Netcat reported that TCP port `9997` was open on the Splunk server.
 
-![Kali Linux to Splunk Server Connectivity](../screenshots/10-kali-to-splunk-server-connectivity.png)
+![Kali Linux to Splunk Server Connectivity](screenshots/10-kali-to-splunk-server-connectivity.png)
 
 ### Kali Linux System Verification
 
@@ -247,7 +247,7 @@ df -h /
 
 The output showed an `x86_64` architecture and a 32 GB root filesystem, with 9.5 GB available at the time of the check.
 
-![Kali Linux System Verification](../screenshots/11-kali-system-requirements-verified.png)
+![Kali Linux System Verification](screenshots/11-kali-system-requirements-verified.png)
 
 ### Splunk Universal Forwarder Installation
 
@@ -261,7 +261,7 @@ dpkg -l | grep splunkforwarder
 
 The output showed the installed AMD64 package, version `10.9.0.3`. The installation output also showed creation of the systemd unit file and use of the `splunkfwd` service account.
 
-![Kali Linux Splunk Universal Forwarder Installation](../screenshots/12-kali-splunk-forwarder-installation.png)
+![Kali Linux Splunk Universal Forwarder Installation](screenshots/12-kali-splunk-forwarder-installation.png)
 
 ### Kali Linux Forwarder Configuration and Service Status
 
@@ -275,7 +275,7 @@ systemctl is-active SplunkForwarder.service
 
 The output showed `192.168.1.50:9997` under **Active forwards**, no configured but inactive forwarding destinations, and an active Splunk Universal Forwarder service.
 
-![Kali Linux Forwarder Configuration](../screenshots/13-kali-splunk-forwarder-server-configuration.png)
+![Kali Linux Forwarder Configuration](screenshots/13-kali-splunk-forwarder-server-configuration.png)
 
 ### Rsyslog Service Verification
 
@@ -289,7 +289,7 @@ The output showed that the service was **active (running)** and enabled.
 
 The log files monitored by the Splunk Universal Forwarder included `/var/log/syslog` and `/var/log/auth.log`.
 
-![Kali Linux Rsyslog Service Verification](../screenshots/14-kali-rsyslog-service-verification.png)
+![Kali Linux Rsyslog Service Verification](screenshots/14-kali-rsyslog-service-verification.png)
 
 ### Linux Log Collection Configuration
 
@@ -302,7 +302,7 @@ The Splunk Universal Forwarder `inputs.conf` file on Kali Linux contained two mo
 
 Both inputs were enabled with `disabled = 0`.
 
-![Kali Linux Log Input Configuration](../screenshots/15-kali-linux-inputs-config.png)
+![Kali Linux Log Input Configuration](screenshots/15-kali-linux-inputs-config.png)
 
 ### Linux Log Collection Preparation and Testing
 
@@ -322,7 +322,7 @@ logger "KALI-SOC-LAB: Test log forwarding to Splunk"
 
 The test message was used to check the Linux syslog collection and forwarding pipeline.
 
-![Kali Linux Forwarder Log Verification](../screenshots/16-kali-forwarder-log-verification.png)
+![Kali Linux Forwarder Log Verification](screenshots/16-kali-forwarder-log-verification.png)
 
 ### Linux Log Ingestion Verification
 
@@ -345,7 +345,7 @@ Both matching events contained the message:
 
 This verified that the test messages were collected from the Kali endpoint and indexed in Splunk.
 
-![Kali Linux Log Ingestion Verification](../screenshots/17-splunk-kali-linux-log-ingestion.png)
+![Kali Linux Log Ingestion Verification](screenshots/17-splunk-kali-linux-log-ingestion.png)
 
 ### Linux Authentication Log Ingestion Verification
 
@@ -361,7 +361,7 @@ The displayed events included PAM messages, user session activity, `su` activity
 
 This verified that Linux authentication-related log records were being collected and indexed in Splunk.
 
-![Kali Linux Authentication Log Ingestion](../screenshots/18-splunk-kali-authentication-log-ingestion.png)
+![Kali Linux Authentication Log Ingestion](screenshots/18-splunk-kali-authentication-log-ingestion.png)
 
 ## 8. Home SOC – Infrastructure Monitoring Dashboard
 
@@ -381,7 +381,7 @@ The dashboard brings the collected telemetry together in one monitoring view.
 
 The dashboard includes historical Windows event data under `DESKTOP-69UQHJ2`, alongside activity identified under the renamed `Windows-Client` hostname. The historical hostname refers to the earlier identity of the Windows monitoring VM.
 
-![Home SOC Infrastructure Monitoring Dashboard](../screenshots/20-home-soc-infrastructure-dashboard.png)
+![Home SOC Infrastructure Monitoring Dashboard](screenshots/20-home-soc-infrastructure-dashboard.png)
 
 ## 9. Prerequisite Setup – Completion Summary
 
