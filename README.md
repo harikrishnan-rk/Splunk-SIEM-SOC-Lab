@@ -53,5 +53,20 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 
 *Additional scenarios will be documented as the lab develops.*
 ## Dashboards and Evidence
+### Home SOC - Infrastructure Monitoring
 
+A centralized Splunk dashboard providing an overview of Windows and Linux endpoint activity.
+
+**Monitoring panels include:**
+- Endpoint Log Activity
+- Event Distribution
+- Windows Security Monitoring
+- Linux Authentication Monitoring
+- PowerShell Activity Monitoring
+- Recent Security Activity
+- Windows Failed Login Monitoring
+
+The dashboard includes interactive drilldowns to investigate underlying events and review relevant log details.
+
+Dashboard screenshots and investigation evidence will be added as the scenarios are completed.
 ## Key Learnings
