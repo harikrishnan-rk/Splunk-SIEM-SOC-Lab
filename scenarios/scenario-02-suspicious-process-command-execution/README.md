@@ -78,21 +78,21 @@ I also compared PowerShell Event ID 4104 with Windows process creation Event ID 
 
 ### Windows PowerShell Script Block Logging
 
-![PowerShell ScriptBlock test](evidence/01-windows-powershell-scriptblock-test.webp)
+![PowerShell ScriptBlock test](evidence/01-windows-powershell-scriptblock-test.png)
 
-![PowerShell whoami execution](evidence/02-windows-powershell-whoami-scriptblock.webp)
+![PowerShell whoami execution](evidence/02-windows-powershell-whoami-scriptblock.png)
 
 ### Windows Process Creation and Execution Investigation
 
-![Windows process parent child correlation](evidence/03-windows-process-parent-child-correlation.webp)
+![Windows process parent child correlation](evidence/03-windows-process-parent-child-correlation.png)
 
-![PowerShell execution policy bypass](evidence/04-windows-powershell-executionpolicy-bypass.webp)
+![PowerShell execution policy bypass](evidence/04-windows-powershell-executionpolicy-bypass.png)
 
-![PowerShell bypass ScriptBlock evidence](evidence/05-windows-powershell-bypass-scriptblock.webp)
+![PowerShell bypass ScriptBlock evidence](evidence/05-windows-powershell-bypass-scriptblock.png)
 
 ### Linux Sudo Command Execution
 
-![Kali Linux sudo command execution](evidence/06-kali-linux-sudo-command-execution.webp)
+![Kali Linux sudo command execution](evidence/06-kali-linux-sudo-command-execution.png)
 
 ---
 
