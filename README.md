@@ -92,22 +92,33 @@ Splunk Universal Forwarders collect and forward endpoint logs to Splunk Enterpri
 
 **Detailed Documentation:** [Scenario 02 — Suspicious Process and Command Execution](scenarios/scenario-02-suspicious-process-command-execution/README.md)
 
-### Scenario 03: Network Reconnaissance and Threat Detection
+### Scenario 03: Network Monitoring, Intrusion Detection and Endpoint Correlation
 
-**Status:** Planned
+**Status:** Completed
 
-- Investigate network reconnaissance and port scanning activity.
-- Monitor suspicious connection attempts and network-related events.
-- Analyse activity generated from the Kali Linux testing environment.
-- Correlate network-related activity with endpoint events using Splunk.
+**Investigation Focus:** What network activity is occurring, and does it indicate suspicious behaviour?
+
+- Installed and configured Suricata IDS on the Kali Linux monitoring endpoint.
+- Installed and validated the Emerging Threats Open ruleset.
+- Generated controlled network reconnaissance activity using Nmap.
+- Created and tested a custom Suricata rule to detect TCP SYN port scanning.
+- Forwarded Suricata EVE JSON logs to Splunk and configured a dedicated network index.
+- Investigated network alerts, flow records, source and destination details, and destination ports using SPL.
+- Enabled Windows Filtering Platform connection auditing and investigated blocked inbound connection events (Event ID 5157).
+- Correlated network activity from Kali Linux with Windows endpoint security events.
+- Built a Network Monitoring dashboard tab in Splunk.
+
+**Detailed Documentation:** [Scenario 03 — Network Monitoring, Intrusion Detection and Endpoint Correlation](scenarios/scenario-03-network-monitoring/README.md)
 
 ## Dashboards and Evidence
 
 ### Home SOC - Infrastructure Monitoring
 
-A centralized Splunk dashboard providing an overview of Windows and Linux endpoint activity.
+A centralized Splunk dashboard providing visibility into Windows and Linux endpoint activity, authentication events, process execution, and network security monitoring.
 
-**Monitoring panels include:**
+The dashboard contains two monitoring tabs:
+
+**Endpoint Monitoring**
 
 - Endpoint Log Activity
 - Event Distribution
@@ -117,11 +128,26 @@ A centralized Splunk dashboard providing an overview of Windows and Linux endpoi
 - Recent Security Activity
 - Windows Failed Login Monitoring
 
+**Network Monitoring**
+
+- Suricata Alert Distribution
+- Network Activity Overview
+- Top 10 Destination Ports
+- Network Activity Timeline
+- Source to Destination Traffic
+- Reconnaissance Detection Activity
+
 ### Infrastructure Monitoring Dashboard
 
 ![Home SOC Infrastructure Dashboard](images/20-home-soc-infrastructure-dashboard.png)
 
-This dashboard provides centralized visibility into Windows and Linux endpoint activity, security events, authentication activity, and PowerShell operations. Interactive drilldowns allow investigation of underlying events.
+Provides centralized visibility into Windows and Linux endpoint activity, authentication events, and PowerShell operations. Interactive drilldowns allow investigation of underlying events.
+
+### Network Monitoring Dashboard
+
+![Network Monitoring Dashboard](scenarios/scenario-03-network-monitoring/evidence/Scenario03_Network_Monitoring_Dashboard.png)
+
+Provides visibility into Suricata alerts, network flows, destination ports, traffic patterns, and reconnaissance detection activity. It supports investigation of network events and correlation with Windows endpoint security logs.
 
 Detailed investigation procedures, findings, and supporting evidence are maintained in the individual scenario documentation.
 
@@ -136,3 +162,10 @@ Detailed investigation procedures, findings, and supporting evidence are maintai
 - Writing SPL queries to investigate and correlate security events.
 - Building monitoring dashboards with interactive drilldowns.
 - Distinguishing normal endpoint activity from potentially suspicious behaviour.
+- Deploying and configuring Suricata IDS for network monitoring.
+- Installing and validating Emerging Threats Open detection rules.
+- Forwarding and analysing Suricata EVE JSON events in Splunk.
+- Investigating network reconnaissance and TCP SYN port-scan activity.
+- Analysing network flow records and distinguishing observed traffic from successful connections.
+- Correlating network alerts with Windows Filtering Platform security events.
+- Building network monitoring dashboards for SOC investigation.
