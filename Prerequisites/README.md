@@ -14,6 +14,7 @@ The lab focuses on:
 - Process and command execution monitoring.
 - Security event investigation using Splunk Search Processing Language (SPL).
 - SOC dashboard development.
+- Network monitoring and intrusion detection using Suricata.
 
 ## 2. Initial Planning and Lab Design
 
@@ -383,6 +384,8 @@ The dashboard includes historical Windows event data under `DESKTOP-69UQHJ2`, al
 
 ![Home SOC Infrastructure Monitoring Dashboard](screenshots/20-home-soc-infrastructure-dashboard.png)
 
+The dashboard was subsequently expanded with a **Network Monitoring** tab, integrating Suricata alerts, network flow activity, destination-port analysis, and reconnaissance detection. Refer to Scenario 03 for the dashboard implementation and investigation evidence.
+
 ## 9. Prerequisite Setup – Completion Summary
 
 The following infrastructure and collection tasks were completed:
@@ -398,7 +401,7 @@ The following infrastructure and collection tasks were completed:
 9. Installed and configured Splunk Universal Forwarder on Kali Linux.
 10. Verified the Rsyslog service and configured Linux log-file monitoring.
 11. Verified Linux syslog and authentication event ingestion.
-12. Created the Home SOC Infrastructure Monitoring dashboard.
+12. Created the Home SOC Infrastructure Monitoring dashboard with endpoint monitoring capabilities.
 
 ## 10. Project Status
 
