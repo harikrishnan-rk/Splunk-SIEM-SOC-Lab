@@ -404,11 +404,12 @@ The following infrastructure and collection tasks were completed:
 
 The initial infrastructure setup and Windows/Linux log collection have been completed and verified through the evidence presented in this section.
 
-The following detection scenarios have also been completed:
+The following detection and monitoring scenarios have also been completed:
 
-- **Scenario 01 – Windows Authentication Monitoring**
-- **Scenario 02 – Process and Command Monitoring**
+- **Scenario 01 – Endpoint Authentication Monitoring**
+- **Scenario 02 – Suspicious Process and Command Execution**
+- **Scenario 03 – Network Monitoring, Intrusion Detection and Endpoint Correlation**
 
-**Scenario 03 is planned and will be documented separately once implemented.**
+Each scenario includes its own documentation, investigation procedures, findings, and supporting evidence.
 
-The following project sections document the completed detection scenarios and their investigation results.
+The project demonstrates centralized log collection, endpoint security monitoring, network intrusion detection, event investigation, and endpoint/network event correlation using Splunk.
