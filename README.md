@@ -4,9 +4,9 @@ A practical home SOC lab built using Splunk Enterprise to monitor Windows and Li
 
 ## Project Status
 
-**Current Stage:** Initial SIEM deployment, endpoint monitoring, and Scenarios 01 and 02 completed.
+**Completed:** Initial SIEM deployment, endpoint monitoring, and Scenarios 01, 02, and 03.
 
-**Next Stage:** Scenario 03 — Network Reconnaissance and Threat Detection.
+**Next Stage:** Further detection engineering, alert tuning, and SOC investigation improvements.
 
 ## Project Overview
 
